@@ -22,14 +22,6 @@ $ sudo yum install gcc gcc-c++ make
 $ ./configure —prefix=/home/gameshuttle/packages
 
 
-## 현재 경로 내에서 심볼링 링크 찾기
-
-find . -type l -ls
-
-## 시간순 정렬
-
-ls -latr (시간순정렬)
-
 ## http 헷갈리는거
 
 401 Unauthorized : 인증되지 않은 사용자.
@@ -89,23 +81,14 @@ sudo vi /etc/apt/sources.list
  
 http://stackoverflow.com/questions/4407631/is-there-windows-system-event-on-active-window-changed
  
-현재사용중인 모든 포트 조회
-$ lsof -i -P | grep -i "listen"
-http://khie74.tistory.com/1169521441
- 
- 
+
 ## OSX PHP55 + pthread
 $ brew install php55 --with-fpm --with-thread-safety --without-apache --without-pear
  
+
 ssh key사용하기
 ssh -i xignify_key.pem ubuntu@54.213.25.176
 http://ec2-54-213-25-176.us-west-2.compute.amazonaws.com/
- 
-Linux에서 패키지 조회 및 패키지 삭제
- 
-$ apt-get remove --purge *
-$ dpkg -l | grep *
- 
  
 ## School Server Init
  
@@ -119,20 +102,12 @@ $ service nginx start
 $ apt-get install php5-mysql
  
  
-Iconv 사용법 (from, to )
-iconv -c -f euc-kr -t utf-8 20131216.sql > 20131216_utf.sql
- 
  
 composer update가 먹통인경우
 가끔 git에 push하자마자 제대로 패키지를 못불러올 경우 내 컴퓨터에 있는 패키지 정보를 갱신해준다.
 $ composer show wan2land/wandu-core
  
-nslookup을 통해 dns조회
-nslookup -type=mx packtorymedi.com
-nslookup
-> set type=mx
-> wani.kr
- 
+
  
 git 충돌방지를 위한 Unicode 설정 (OSX와Linux한글 호환문제)
  
@@ -203,10 +178,7 @@ git reset HEAD~2 : 마지막 2개의 커밋을 취소. 워킹트리는 보존됨
 참고1 : http://whiteship.me/?p=13516 (자세한 설명)
 참고2 : http://ecogeo.tistory.com/276 (더 많은 복구 명령어)
  
-열려있는 포트 확인
- 
-netstat -an | grep "LISTEN “
- 
+
 권한 문제로 제대로 launchctl이 안된다면?
  
 $ sudo chown root ~~~
@@ -678,4 +650,3 @@ sudo apt-cache show 패키지이름
 
 
 apt를 이용해서 설치된 deb패키지는 /var/cache/apt/archive/ 에 설치가 됩니다.
-
