@@ -66,6 +66,12 @@ Maximum Password Age [90]: 99999
 find . -type l -ls
 ```
 
+### 본문 내용 포함 파일 찾기
+
+```sh
+find . -type file -name '*.php' | xargs grep "Blabla" | more
+```
+
 ### 시간순 정렬
 
 ```sh
