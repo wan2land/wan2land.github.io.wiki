@@ -3,7 +3,7 @@
 ## 목차
 
 - [Bash Command](Bash-Command)
-- [Node.js](Node-js)
+- [Node.js](Node.js)
 
 
 ## 이 아래는 다른 잡필기 문서에서 그냥 복붙해온내용 (정리필요)
