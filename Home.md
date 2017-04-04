@@ -5,6 +5,7 @@
 - [Bash Command](Bash-Command)
   - [Git](Git)
 - [Node.js](Node.js)
+- [MySQL](MySQL)
 
 
 ## 이 아래는 다른 잡필기 문서에서 그냥 복붙해온내용 (정리필요)
