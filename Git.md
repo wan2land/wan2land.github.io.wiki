@@ -1,3 +1,9 @@
+## Git Stash Pop 사용하다가 충돌 났을 때
+
+```sh
+git commit -a -m WIP && git reset HEAD^ && git stash drop
+```
+
 ## 반영된 브랜치 보기
 
 ```
