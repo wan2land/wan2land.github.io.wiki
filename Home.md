@@ -7,6 +7,7 @@
 - [Node.js](Node.js)
 - [MySQL](MySQL)
 
+
  ## 이 하위는 미정리 항목들입니다.
 
 ### RabbytMQ
@@ -24,11 +25,6 @@ sudo rabbitmqctl set_permissions -p / keep ".*" ".*" ".*"
 $ sudo chown root ~~~
 $ sudo chmod 0644 ~~~
  
-Git 내용이 깨졌을 때 특정커밋으로 돌아가고자 할대.
- 
-각각 브랜치에서 다음 내용을 실행한다.
-$ git reset 5e5c201687a3500010d9e96a42cd34b99983a4c1
-$ git reset —hard
  
  
  
