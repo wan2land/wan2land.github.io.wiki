@@ -85,7 +85,8 @@ ls -latr
 ```sh
 apt-get remove --purge *
 dpkg -l | grep *
- ```
+ 
+```
  
 ## 기타
 
@@ -93,6 +94,7 @@ dpkg -l | grep *
 
 ```sh
 top
+
 ```
 
 `Shift + f`를 누르면 정렬 메뉴가 나옵니다. 정렬할 값을 선택하고 s누르고 q누르면 세팅이 저장됩니다.
