@@ -4,7 +4,6 @@
 
 - [Bash Command](Bash-Command)
   - [Git](Git)
-- [Node.js](Node.js)
 - [MySQL](MySQL)
 
 
@@ -33,3 +32,10 @@ location ~ files/(.+)\.php$ {
 
 - PHP 설정
     - [PHP 최대 자식수 구하기](http://gafani.tistory.com/entry/PHPFPM-%EC%B5%9C%EB%8C%80-%EC%9E%90%EC%8B%9D-%EA%B0%9C%EC%88%98-%EA%B5%AC%ED%95%98%EA%B8%B0)
+
+## Javascript
+
+- Node
+    - [Better local require() paths for Node.js](https://gist.github.com/branneman/8048520) -
+ require('../../../../') 이런 코드가 가끔 존해하는데 해결하기 위한 좋은 방안들.
+        - => 요즘에는 Webpack 사용하면 거의 해결되긴 합니다.
